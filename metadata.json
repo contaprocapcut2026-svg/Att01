@@ -1,0 +1,6 @@
+{
+  "name": "Cyberbullying e Polarização",
+  "description": "Uma apresentação interativa, moderna e animada sobre o impacto do cyberbullying, algoritmos e polarização digital na visão dos jovens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
